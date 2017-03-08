@@ -1,3 +1,5 @@
-CIYAM - http://ciyam.org/at/  
+CIYAM - http://ciyam.org/at  
 Lexicon - http://asset.lexicon.uk  
 Fuse - Discord Help.  
+Burst-team.us - http://web.burst-team.us  
+Burstnation.com - http://burstnation.com  
