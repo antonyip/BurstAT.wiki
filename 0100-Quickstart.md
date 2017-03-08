@@ -2,7 +2,7 @@ If you're here, you're probably either interested in whatever this is. So let me
 
 Here we have a script. https://github.com/antonyip/BurstAT/blob/master/at/SimpleAT.txt Read through it if you want to. But it is really of no major consequence. This code was compiled using the compiler at http://burst.lexitoshi.uk/smartcontractor.html#atassembler and generated a code that is
 
-`0100000000bd595fe2e8784e6e010100000000f2052a01000000010200000000943577000000003033040303000000352501040000001b040000002d3507030300000035060305000000220500000001000000de320a03330204020000001a280000003500040600000022060000000100000018331601000000003302040200000028`
+`0100000000bd595fe2e8784e6e010700000000f2052a010000000101000000005ed0b200000000010200000000943577000000003033040303000000352501040000001b040000002d3507030300000035060305000000220500000001000000de320a03330204020000001a350000003500040600000022060000000700000018331601000000003302040200000028`
 
 NOTE: AT's only work on Local Wallets
 
@@ -17,9 +17,9 @@ We fund the account with some burst, so that the code can start running.
 
 And the AT is ready to run.
 
-Now all you need to do is send 50 BURST to the BURST account at  
-BURST-VMC6-CYT7-U8N8-5Z4LK  
-and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 50, it will ignore you based on the code.
+Now all you need to do is send 55 BURST to the BURST account at  
+BURST-2BQK-NX74-4AG9-C9QD4  
+and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 55, it will ignore you based on the code.
 
 That is the basics of AT in BURST.
 
