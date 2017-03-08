@@ -5,3 +5,5 @@
 * value 0x0000000000000000  
 
 All values are supposed to be signed.
+
+You probably don't need to know this unless you want to write a compiler or are trying to debug the compiler.
