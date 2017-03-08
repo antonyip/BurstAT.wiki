@@ -17,6 +17,8 @@ We fund the account with some burst, so that the code can start running.
 
 And the AT is ready to run.
 
-Now all you need to do is send 50 BURST to the BURST account at BURST-VMC6-CYT7-U8N8-5Z4LK and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 50, it will ignore you based on the code.
+Now all you need to do is send 50 BURST to the BURST account at  
+BURST-VMC6-CYT7-U8N8-5Z4LK  
+and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 50, it will ignore you based on the code.
 
 
