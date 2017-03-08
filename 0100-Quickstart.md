@@ -13,11 +13,11 @@ The response comes from the server
 You can see the text version @ https://github.com/antonyip/BurstAT/blob/master/response/SimpleATResponse.txt
 
 We then get the BURST account of the AT after the thing has 1 confirmation.
-<insert photo of BURST Account>
+.insert photo of BURST Account.
 
 We fund the account with some burst, so that the code can start running.
-<insert photo of BURST funding>
-<insert photo of AT showing balance>
+.insert photo of BURST funding.
+.insert photo of AT showing balance.
 
 And the AT is ready to run.
 
