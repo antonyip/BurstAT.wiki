@@ -17,9 +17,9 @@ We fund the account with some burst, so that the code can start running.
 
 And the AT is ready to run.
 
-Now all you need to do is send 55 BURST to the BURST account at  
-BURST-2BQK-NX74-4AG9-C9QD4  
-and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 55, it will ignore you based on the code.
+Now all you need to do is send 50 BURST to the BURST account at  
+BURST-8QQN-3UEC-C7AM-4FLGJ  
+and it will return you 20 BURST automatically! If you send it anymore, it will still return you 20. However, if you send it less than 50, it will ignore you based on the code.
 
 That is the basics of AT in BURST.
 
