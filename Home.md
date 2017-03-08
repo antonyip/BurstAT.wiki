@@ -3,4 +3,4 @@ BurstAT is a repository filled with all the experiments that I have personally t
 
 If you're here to get some basic understanding of how AT's work, feel free to look around or ask me questions through email.
 
-Burstcoin is a cryptocurrency which uses Proof of Capacity for mining and is energy efficient. Visit http://web.burst-coin.com or http://www.burstnation.com for more information about BURSTCOIN.
+Burstcoin is a cryptocurrency which uses Proof of Capacity for mining and is energy efficient. Visit http://web.burst-team.us or http://www.burstnation.com for more information about BURSTCOIN.
