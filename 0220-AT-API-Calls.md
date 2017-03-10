@@ -18,3 +18,6 @@ FUN @WalletBalance get_Current_Balance
 
 Function Set B1 to the value in DeveloperWallet  
 FUN set_B1 $DeveloperWallet
+
+Function GetCurrentTime. Time is in the higher 8 bytes in blockheight
+FUN @CurrentTime get_Block_Timestamp
