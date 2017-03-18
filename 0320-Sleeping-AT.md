@@ -14,7 +14,9 @@ Seems like this function only sleeps for 1 block instead of 5.
 > SLP_DAT           0x25   addr                   sleep until $addr timestamp*  
 > SLP_IMD           0x2a                          sleep until the next block  
 > *where timestamp is actually a 32 bit block height stored in the high order 32 bits of the address value and
-> if the block height is not greater than the current block height then it will instead just operate as SLP_IMD
+> if the block height is not greater than the current block height then it will instead just operate as SLP_IMD  
+
+
 Taken from http://ciyam.org/at/at.html
 
 
