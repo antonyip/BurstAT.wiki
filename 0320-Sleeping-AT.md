@@ -2,4 +2,8 @@ This is an AT that sleeps and wakes up every 5 blocks to update some values. Jus
 
 Code at https://github.com/antonyip/BurstAT/blob/master/at/SleepTest.txt
 
-Untested
+AT ID
+8535678068889427767
+BURST-Y9TR-ZD8M-NC8B-9K8XE
+
+Testing in progress
