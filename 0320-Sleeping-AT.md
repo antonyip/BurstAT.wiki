@@ -31,8 +31,8 @@ BURST-SH4E-DP6Q-KUBP-6ZVGR
 how the fuck does #cf2e050000000000 = 679321
 some enlighten me pls
 
-3rd run
-BURST-E82Y-3TYD-CXCQ-9LHRY
-9177757759686711326
-
+3rd run  
+BURST-E82Y-3TYD-CXCQ-9LHRY  
+9177757759686711326  
+ 
 Seems like i didn't need all those calculations.
