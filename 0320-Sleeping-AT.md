@@ -2,10 +2,9 @@ This is an AT that sleeps and wakes up every 5 blocks to update some values. Jus
 
 Code at https://github.com/antonyip/BurstAT/blob/master/at/SleepTest.txt
 
-AT ID  
+1st Run  
 8535678068889427767  
 BURST-Y9TR-ZD8M-NC8B-9K8XE  
-
 2.4 on first run  
 1.6 on subsequence activations  
 
@@ -21,4 +20,12 @@ Taken from http://ciyam.org/at/at.html
 
 
 Compiler compiles fine. Just need to figure out what went wrong with my calculations of address.  
+
+
+2nd Run  
+5457095412130004044  
+BURST-SH4E-DP6Q-KUBP-6ZVGR  
+2.5 on first run  
+1.7 on subsequence activations  
+
 Testing in progress
