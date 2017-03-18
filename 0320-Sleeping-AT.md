@@ -28,4 +28,5 @@ BURST-SH4E-DP6Q-KUBP-6ZVGR
 2.5 on first run  
 1.7 on subsequence activations  
 
-Testing in progress
+how the fuck does #cf2e050000000000 = 679321
+some enlighten me pls
