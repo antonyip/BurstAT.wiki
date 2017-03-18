@@ -6,4 +6,5 @@ AT ID
 8535678068889427767  
 BURST-Y9TR-ZD8M-NC8B-9K8XE  
 
+2.4 burst per activation.
 Testing in progress
