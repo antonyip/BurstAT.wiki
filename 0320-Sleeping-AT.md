@@ -6,7 +6,9 @@ AT ID
 8535678068889427767  
 BURST-Y9TR-ZD8M-NC8B-9K8XE  
 
-2.4 burst per activation.
-Testing in progress
+2.4 on first run  
+1.6 on subsequence activations  
 
 Seems like this function only sleeps for 1 block instead of 5.
+
+Testing in progress
