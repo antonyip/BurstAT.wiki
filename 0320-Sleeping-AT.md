@@ -8,3 +8,5 @@ BURST-Y9TR-ZD8M-NC8B-9K8XE
 
 2.4 burst per activation.
 Testing in progress
+
+Seems like this function only sleeps for 1 block instead of 5.
