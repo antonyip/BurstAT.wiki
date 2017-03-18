@@ -39,7 +39,7 @@ Seems like i didn't need all those calculations.
 
 mistake in 5.. should be at the end instead..
 
-4th run
-BURST-2CKC-J9GS-MLQM-4RH5T
-3210494246524037674
-
+4th run  
+BURST-2CKC-J9GS-MLQM-4RH5T  
+3210494246524037674  
+ 
