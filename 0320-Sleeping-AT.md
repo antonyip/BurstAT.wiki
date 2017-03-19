@@ -2,6 +2,11 @@ This is an AT that sleeps and wakes up every 5 blocks to update some values. Jus
 
 Code at https://github.com/antonyip/BurstAT/blob/master/at/SleepTest.txt
 
+4th run  
+BURST-2CKC-J9GS-MLQM-4RH5T  
+3210494246524037674  
+
+-- OLD EDITS --   
 1st Run  
 8535678068889427767  
 BURST-Y9TR-ZD8M-NC8B-9K8XE  
@@ -27,9 +32,6 @@ Compiler compiles fine. Just need to figure out what went wrong with my calculat
 BURST-SH4E-DP6Q-KUBP-6ZVGR  
 2.5 on first run  
 1.7 on subsequence activations  
-
-how the fuck does #cf2e050000000000 = 679321
-some enlighten me pls
 
 3rd run  
 BURST-E82Y-3TYD-CXCQ-9LHRY  
