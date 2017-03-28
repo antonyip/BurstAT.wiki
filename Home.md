@@ -6,3 +6,5 @@ If you're here to get some basic understanding of how AT's work, feel free to lo
 Feel free to leave comments and issues in the [Issues](https://github.com/antonyip/BurstAT/issues) tab. Ideas on what I should work on next are appreciated.
 
 BURSTCOIN is a cryptocurrency which uses Proof of Capacity for mining and is energy efficient. Visit http://web.burst-team.us or http://www.burstnation.com for more information about BURSTCOIN.
+
+donate - BURST-YQFX-X5K7-UCER-8SMMW
